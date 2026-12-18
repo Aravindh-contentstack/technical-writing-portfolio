@@ -39,7 +39,7 @@ I turned each style guide rule into a script that a machine can run.
 |---|---|
 | Scripted rules | 181+ |
 | Samples per rule | 100 |
-| Tokens per document review | From about 500 to under 200 |
+| Tokens per document review | From about 500K to under 200K |
 
 - Every writer gets the same feedback on the same issue.
 - Reviewers spend their time on accuracy and structure, not on style comments.
